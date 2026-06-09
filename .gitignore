@@ -1,0 +1,7 @@
+gitignore
+
+__pycache__/
+.venv/
+.idea/
+in.txt
+out.txt
